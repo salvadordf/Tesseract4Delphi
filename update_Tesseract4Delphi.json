@@ -2,9 +2,9 @@
   "UpdateLazPackages" : [
     {
       "ForceNotify" : true,
-      "InternalVersion" : 16,
+      "InternalVersion" : 17,
       "Name" : "tesseract4delphi.lpk",
-      "Version" : "1.2.5"
+      "Version" : "1.2.6"
     }
   ],
   "UpdatePackageData" : {
