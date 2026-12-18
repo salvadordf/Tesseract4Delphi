@@ -14,7 +14,7 @@ Tesseract4Delphi demos have been tested in Windows 10, Windows 11 and Linux Mint
 * [Installation in Lazarus FPC](https://github.com/salvadordf/Tesseract4Delphi/wiki/Installation-in-Lazarus-FPC)
 
 ## Tesseract and Leptonica binaries
-* **Windows:** The _bin32_ and _bin64_ directories contain the Windows binaries of Tesseract 5.5.3. It's required to install the Microsoft Visual C++ 2017 Redistributable package [available here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version).
+* **Windows:** The _bin32_ and _bin64_ directories contain the Windows binaries of Tesseract 5.5.5. It's required to install the Microsoft Visual C++ 2017 Redistributable package [available here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version).
 * **Linux:** Install the libtesseract-dev and libleptonica-dev packages with the following command on Debian, Ubuntu or Linux Mint.
 ```
 sudo apt install libtesseract-dev libleptonica-dev
