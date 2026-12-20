@@ -1,20 +1,20 @@
 # Tesseract4Delphi [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=Use%20Tesseract4Delphi%20to%20recognize%20text%20in%20images&url=https://github.com/salvadordf/Tesseract4Delphi&via=briskbard&hashtags=Tesseract4Delphi,delphi,lazarus,fpc)
 Tesseract4Delphi is a [Delphi](https://www.embarcadero.com/products/delphi/starter) and [Lazarus/FPC](https://www.lazarus-ide.org/) component that uses the [Tesseract project](https://github.com/tesseract-ocr/tesseract) to recognize text in images (OCR).
 
-Tesseract4Delphi is based in the [TTesseractOCR4 project](https://github.com/r1me/TTesseractOCR4) made by Damian Woroch and it uses [Tesseract 5.5.5](https://github.com/tesseract-ocr/tesseract).
+Tesseract4Delphi is based in the [TTesseractOCR4 project](https://github.com/r1me/TTesseractOCR4) made by Damian Woroch and it uses [Tesseract 5.5.6](https://github.com/tesseract-ocr/tesseract).
 
 The _assets\tessdata_ directory contains the models for several languages. For additional languages and trained models visit the [Tessdata repository](https://github.com/tesseract-ocr/tessdata).
 
 Tesseract4Delphi was developed and tested on Delphi 13.2, Delphi 6 and Lazarus 4.8/FPC 3.2.2. 
 
-Tesseract4Delphi demos have been tested in Windows 10, Windows 11 and Linux Mint 22.3.
+Tesseract4Delphi demos have been tested in Windows 10, Windows 11 and Linux Mint 27.
 
 ## Installation instructions
 * [Installation in Delphi](https://github.com/salvadordf/Tesseract4Delphi/wiki/Installation-in-Delphi)
 * [Installation in Lazarus FPC](https://github.com/salvadordf/Tesseract4Delphi/wiki/Installation-in-Lazarus-FPC)
 
 ## Tesseract and Leptonica binaries
-* **Windows:** The _bin32_ and _bin64_ directories contain the Windows binaries of Tesseract 5.5.5. It's required to install the Microsoft Visual C++ 2017 Redistributable package [available here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version).
+* **Windows:** The _bin32_ and _bin64_ directories contain the Windows binaries of Tesseract 5.5.6. **It's required to install the Microsoft Visual C++ 2017 Redistributable package** [available here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version).
 * **Linux:** Install the libtesseract-dev and libleptonica-dev packages with the following command on Debian, Ubuntu or Linux Mint.
 ```
 sudo apt install libtesseract-dev libleptonica-dev
